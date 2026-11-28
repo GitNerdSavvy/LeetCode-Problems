@@ -2009,4 +2009,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/GitNerdSavvy/LeetCode-Problems/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/GitNerdSavvy/LeetCode-Problems/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/GitNerdSavvy/LeetCode-Problems/tree/master/0886-possible-bipartition) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/GitNerdSavvy/LeetCode-Problems/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
